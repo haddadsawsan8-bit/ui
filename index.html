@@ -1,0 +1,620 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <title>pokit.ai</title>
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <div class="navbar-content">
+        <div class="logo-container">
+           <img src="images/logo-transparent.png" alt="POKIT Logo" class="logo">
+            <span class="brand-name">pokit.ai</span>
+        </div>
+
+        <button class="gradient-btn" id="navbar-btn">
+            join waitlist
+        </button>
+    </div>
+
+    <!-- Hero Section -->
+    <div class="content-section">
+        <div class="compact-box">
+            <h1>Build production-ready app with full control.</h1>
+            <p class="lead-text">Backend included. Design systems built-in.<br> Your data stays in your country.</p>
+            <p class="highlight-text">From prompt to production – Without external tools, without cloud lock-in.</p>
+            
+            <button class="gradient-btn content-btn" id="content-btn">
+                join waitlist
+                <span class="arrow">→</span>
+            </button>
+            
+            <p class="launch-date">launching April 15, 2026</p>
+        </div>
+    </div>
+
+    <!-- What You Can Build Section -->
+    <div class="bg-white">
+        <section class="py-16 px-4 sm:px-6 lg:px-8">
+            <div class="max-w-7xl mx-auto">
+                <div class="text-center mb-12">
+                    <h2 class="mt-2 text-3xl font-bold text-gray-900 sm:text-4xl">What you can build with Pockit</h2>
+                    <p class="mt-4 max-w-2xl mx-auto text-lg text-gray-600">
+                        Pockit is your complete product stack.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-3">
+                    <div class="bg-white p-8 rounded-xl shadow-md hover:shadow-lg transition-shadow duration-300">
+                        <div class="w-14 h-14 bg-orange-50 rounded-lg flex items-center justify-center mb-6">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-orange-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z" />
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-semibold text-gray-800 mb-3">B2B SaaS</h3>
+                        <p class="text-gray-600">
+                            subscription platforms, workflow tools, admin dashboards
+                        </p>
+                    </div>
+                    
+                    <div class="bg-white p-8 rounded-xl shadow-md hover:shadow-lg transition-shadow duration-300">
+                        <div class="w-14 h-14 bg-orange-50 rounded-lg flex items-center justify-center mb-6">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-orange-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z" />
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-semibold text-gray-800 mb-3">Consumer Apps</h3>
+                        <p class="text-gray-600">
+                          social products, communities, mobile-first platforms
+                        </p>
+                    </div>
+                    
+                    <div class="bg-white p-8 rounded-xl shadow-md hover:shadow-lg transition-shadow duration-300">
+                        <div class="w-14 h-14 bg-orange-50 rounded-lg flex items-center justify-center mb-6">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-orange-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 5a1 1 0 011-1h14a1 1 0 011 1v2a1 1 0 01-1 1H5a1 1 0 01-1-1V5zM4 13a1 1 0 011-1h6a1 1 0 011 1v6a1 1 0 01-1 1H5a1 1 0 01-1-1v-6zM16 13a1 1 0 011-1h2a1 1 0 011 1v6a1 1 0 01-1 1h-2a1 1 0 01-1-1v-6z" />
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-semibold text-gray-800 mb-3">Marketplaces</h3>
+                        <p class="text-gray-600">
+                           booking systems, rentals, two-sided platforms
+                        </p>
+                    </div>
+                    
+                    <div class="bg-white p-8 rounded-xl shadow-md hover:shadow-lg transition-shadow duration-300">
+                        <div class="w-14 h-14 bg-orange-50 rounded-lg flex items-center justify-center mb-6">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-orange-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-semibold text-gray-800 mb-3">E-commerce</h3>
+                        <p class="text-gray-600">
+                            storefronts, payments, inventory, checkout
+                        </p>
+                    </div>
+                    
+                    <div class="bg-white p-8 rounded-xl shadow-md hover:shadow-lg transition-shadow duration-300">
+                        <div class="w-14 h-14 bg-orange-50 rounded-lg flex items-center justify-center mb-6">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-orange-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 7v10c0 2.21 3.582 4 8 4s8-1.79 8-4V7M4 7c0 2.21 3.582 4 8 4s8-1.79 8-4M4 7c0-2.21 3.582-4 8-4s8 1.79 8 4" />
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-semibold text-gray-800 mb-3">Landing Pages & Websites</h3>
+                        <p class="text-gray-600">
+                           marketing sites, waitlists, SEO pages
+                        </p>
+                    </div>
+                    
+                    <div class="bg-white p-8 rounded-xl shadow-md hover:shadow-lg transition-shadow duration-300">
+                        <div class="w-14 h-14 bg-orange-50 rounded-lg flex items-center justify-center mb-6">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-orange-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-semibold text-gray-800 mb-3">Internal Tools</h3>
+                        <p class="text-gray-600">
+                          CRMs, admin panels, analytics dashboards
+                        </p>
+                    </div>
+                </div>
+
+                <p class="mt-6 text-m font-medium text-gray-600 text-center sm:text-m">
+                    All powered by the same integrated backend and design systems.
+                </p>
+            </div>
+        </section>
+    </div>
+
+    <!-- One Stack Section -->
+    <div class="content-section">
+        <div class="new-compact-box">
+            <h1>One stack. Zero glue.</h1>
+            <p class="lead-text">Everything is native inside Pockit.</p>
+            
+            <div class="bg-white rounded-2xl shadow-xl p-8 md:p-12 w-full max-w-5xl mx-auto mt-8">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+                    <div class="bg-gray-50 p-6 rounded-xl border border-gray-200 hover:border-orange-300 transition-colors duration-300">
+                        <div class="flex items-start">
+                            <div class="w-10 h-10 bg-green-100 rounded-lg flex items-center justify-center mr-4 flex-shrink-0">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-green-600" viewBox="0 0 20 20" fill="currentColor">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd" />
+                                </svg>
+                            </div>
+                            <div>
+                                <h3 class="text-m font-semibold text-gray-800 mb-2">Authentication, database & business logic included</h3>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-gray-50 p-6 rounded-xl border border-gray-200 hover:border-orange-300 transition-colors duration-300">
+                        <div class="flex items-start">
+                            <div class="w-10 h-10 bg-green-100 rounded-lg flex items-center justify-center mr-4 flex-shrink-0">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-green-600" viewBox="0 0 20 20" fill="currentColor">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd" />
+                                </svg>
+                            </div>
+                            <div>
+                                <h3 class="text-m font-semibold text-gray-800 mb-2">No Zapier. No Notion automation spaghetti</h3>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div class="bg-gray-50 p-6 rounded-xl border border-gray-200 hover:border-orange-300 transition-colors duration-300">
+                        <div class="flex items-start">
+                            <div class="w-10 h-10 bg-green-100 rounded-lg flex items-center justify-center mr-4 flex-shrink-0">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-green-600" viewBox="0 0 20 20" fill="currentColor">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd" />
+                                </svg>
+                            </div>
+                            <div>
+                                <h3 class="text-m font-semibold text-gray-800 mb-2">Hosting & deployment built-in</h3>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-gray-50 p-6 rounded-xl border border-gray-200 hover:border-orange-300 transition-colors duration-300">
+                        <div class="flex items-start">
+                            <div class="w-10 h-10 bg-green-100 rounded-lg flex items-center justify-center mr-4 flex-shrink-0">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-green-600" viewBox="0 0 20 20" fill="currentColor">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd" />
+                                </svg>
+                            </div>
+                            <div>
+                                <h3 class="text-m font-semibold text-gray-800 mb-2">Production-grade backend</h3>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Connect Build Section -->
+    <div class="connect-build-section">
+        <div class="max-w-xl mx-auto px-4">
+            <p class="connect-text">
+                you don't connect tools.
+            </p>
+            <div class="mt-2">
+                <p class="build-text">
+                    you build products.
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Design Section -->
+    <div class="design-section">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center mb-8">
+                <h1 class="design-title">Design like world-class products</h1>
+                <div class="design-subtitle">
+                    <p>Pockit doesn't give you templates.</p>
+                    <p>It gives you real design systems.</p>
+                </div>
+            </div>
+            
+            <div class="library-container">
+                <h3 class="library-title">CHOOSE YOUR LIBRARY:</h3>
+                
+                <div class="library-buttons">
+                    <button class="library-button">
+                        <div class="library-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 text-orange-600" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M12 2C6.49 2 2 6.49 2 12s4.49 10 10 10c1.38 0 2.5-1.12 2.5-2.5 0-.61-.23-1.2-.64-1.67-.08-.09-.13-.21-.13-.33 0-.28.22-.5.5-.5H16c3.31 0 6-2.69 6-6 0-4.96-4.49-9-10-9zm5.5 11c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5zm-3-4c-.83 0-1.5-.67-1.5-1.5S13.67 6 14.5 6s1.5.67 1.5 1.5S15.33 9 14.5 9zm-5 0c-.83 0-1.5-.67-1.5-1.5S8.67 6 9.5 6s1.5.67 1.5 1.5S10.33 9 9.5 9zm-3 4c-.83 0-1.5-.67-1.5-1.5S5.67 10 6.5 10s1.5.67 1.5 1.5S7.33 13 6.5 13z"/>
+                            </svg>
+                        </div>
+                        <span>Material</span>
+                    </button>
+                    
+                    <button class="library-button">
+                        <div class="library-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 text-orange-600" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M12 2C6.49 2 2 6.49 2 12s4.49 10 10 10c1.38 0 2.5-1.12 2.5-2.5 0-.61-.23-1.2-.64-1.67-.08-.09-.13-.21-.13-.33 0-.28.22-.5.5-.5H16c3.31 0 6-2.69 6-6 0-4.96-4.49-9-10-9zm5.5 11c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5zm-3-4c-.83 0-1.5-.67-1.5-1.5S13.67 6 14.5 6s1.5.67 1.5 1.5S15.33 9 14.5 9zm-5 0c-.83 0-1.5-.67-1.5-1.5S8.67 6 9.5 6s1.5.67 1.5 1.5S10.33 9 9.5 9zm-3 4c-.83 0-1.5-.67-1.5-1.5S5.67 10 6.5 10s1.5.67 1.5 1.5S7.33 13 6.5 13z"/>
+                            </svg>
+                        </div>
+                        <span>Tailwind UI</span>
+                    </button>
+                    
+                    <button class="library-button">
+                        <div class="library-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 text-orange-600" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M12 2C6.49 2 2 6.49 2 12s4.49 10 10 10c1.38 0 2.5-1.12 2.5-2.5 0-.61-.23-1.2-.64-1.67-.08-.09-.13-.21-.13-.33 0-.28.22-.5.5-.5H16c3.31 0 6-2.69 6-6 0-4.96-4.49-9-10-9zm5.5 11c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5zm-3-4c-.83 0-1.5-.67-1.5-1.5S13.67 6 14.5 6s1.5.67 1.5 1.5S15.33 9 14.5 9zm-5 0c-.83 0-1.5-.67-1.5-1.5S8.67 6 9.5 6s1.5.67 1.5 1.5S10.33 9 9.5 9zm-3 4c-.83 0-1.5-.67-1.5-1.5S5.67 10 6.5 10s1.5.67 1.5 1.5S7.33 13 6.5 13z"/>
+                            </svg>
+                        </div>
+                        <span>Shadcn</span>
+                    </button>
+                    
+                    <button class="library-button">
+                        <div class="library-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 text-orange-600" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M12 2C6.49 2 2 6.49 2 12s4.49 10 10 10c1.38 0 2.5-1.12 2.5-2.5 0-.61-.23-1.2-.64-1.67-.08-.09-.13-.21-.13-.33 0-.28.22-.5.5-.5H16c3.31 0 6-2.69 6-6 0-4.96-4.49-9-10-9zm5.5 11c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5zm-3-4c-.83 0-1.5-.67-1.5-1.5S13.67 6 14.5 6s1.5.67 1.5 1.5S15.33 9 14.5 9zm-5 0c-.83 0-1.5-.67-1.5-1.5S8.67 6 9.5 6s1.5.67 1.5 1.5S10.33 9 9.5 9zm-3 4c-.83 0-1.5-.67-1.5-1.5S5.67 10 6.5 10s1.5.67 1.5 1.5S7.33 13 6.5 13z"/>
+                            </svg>
+                        </div>
+                        <span>Enterprise UI kits</span>
+                    </button>
+                </div>
+            </div>
+            
+            <p class="crafted-text">
+                your product looks <span>crafted</span> - not generated
+            </p>
+        </div>
+    </div>
+
+    <!-- Sovereign AI Section -->
+    <div class="content-section">
+        <div class="gradient-compact-box">
+            <div class="header-with-icon">
+                <div class="icon-circle">
+                    <div class="icon-logo">✓</div>
+                </div>
+                <h1>Sovereign AI by design</h1>
+                <p class="lead-text">Your AI and your data live where your business lives.</p>
+            </div>
+                      
+            <div class="small-cards-grid">
+                <div class="small-card">
+                    <div class="card-header">
+                        <div class="card-icon icon-green-bg">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 icon-green-dark" viewBox="0 0 20 20" fill="currentColor">
+                                <path fill-rule="evenodd" d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z" clip-rule="evenodd" />
+                            </svg>
+                        </div>
+                        <h3 class="card-title">France</h3>
+                    </div>
+                </div>
+                
+                <div class="small-card">
+                    <div class="card-header">
+                        <div class="card-icon icon-green-bg">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 icon-green-dark" viewBox="0 0 20 20" fill="currentColor">
+                                <path fill-rule="evenodd" d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z" clip-rule="evenodd" />
+                            </svg>
+                        </div>
+                        <h3 class="card-title">Dubai (UAE)</h3>
+                    </div>
+                </div>
+                
+                <div class="small-card">
+                    <div class="card-header">
+                        <div class="card-icon icon-green-bg">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 icon-green-dark" viewBox="0 0 20 20" fill="currentColor">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd" />
+                            </svg>
+                        </div>
+                        <h3 class="card-title">No cross-border data leakage</h3>
+                    </div>
+                </div>
+                
+                <div class="small-card">
+                    <div class="card-header">
+                        <div class="card-icon icon-green-bg">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 icon-green-dark" viewBox="0 0 20 20" fill="currentColor">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd" />
+                            </svg>
+                        </div>
+                        <h3 class="card-title">No foreign cloud dependency</h3>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="copyright-text">
+                Your product intelligence stays inside your <span class="gradient-word">Legal perimeter</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Features Section -->
+    <div class="features-section">
+        <div class="features-container">
+            <h2 class="features-main-title">From idea to production-instantly</h2>
+            <p class="features-subtitle">Describe what you want.<br> Pokit generates:</p>
+            
+            <div class="oval-cards-container">
+                <div class="oval-card">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="oval-check-icon" viewBox="0 0 20 20" fill="currentColor">
+                        <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd" />
+                    </svg>
+                    <p class="oval-card-text">Frontend</p>
+                </div>
+                
+                <div class="oval-card">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="oval-check-icon" viewBox="0 0 20 20" fill="currentColor">
+                        <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd" />
+                    </svg>
+                    <p class="oval-card-text">Backend</p>
+                </div>
+                
+                <div class="oval-card">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="oval-check-icon" viewBox="0 0 20 20" fill="currentColor">
+                        <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd" />
+                    </svg>
+                    <p class="oval-card-text">Business logic</p>
+                </div>
+                
+                <div class="oval-card">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="oval-check-icon" viewBox="0 0 20 20" fill="currentColor">
+                        <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd" />
+                    </svg>
+                    <p class="oval-card-text">Design system</p>
+                </div>
+                
+                <div class="oval-card">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="oval-check-icon" viewBox="0 0 20 20" fill="currentColor">
+                        <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd" />
+                    </svg>
+                    <p class="oval-card-text">Infrastructure</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="orange-text-section">
+        <p class="orange-text">
+            Ready to scale from day one.
+        </p>
+    </div>
+
+    <!-- Comparison Section -->
+    <section class="comparison-section">
+        <div class="comparison-container">
+            <h2 class="comparison-title">Pockit vs Lovable</h2>
+            
+            <div class="comparison-table-wrapper">
+                <table class="comparison-table">
+                    <thead>
+                        <tr>
+                            <th></th>
+                            <th>Pockit</th>
+                            <th>Lovable</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Backend</td>
+                            <td>
+                                <div class="feature-check">
+                                    <span class="check-badge">✓</span>
+                                    <span class="feature-text">FuLLy integrated, production-ready</span>
+                                </div>
+                            </td>
+                            <td>
+                                <div class="feature-cross">
+                                    <span class="cross-badge">✗</span>
+                                    <span class="feature-text">External tools requied</span>
+                                </div>
+                            </td>
+                        </tr>
+                        
+                        <tr>
+                            <td>Design system</td>
+                            <td>
+                                <div class="feature-check">
+                                    <span class="check-badge">✓</span>
+                                    <span class="feature-text">BuiLt-in design Libraies</span>
+                                </div>
+                            </td>
+                            <td>
+                                <div class="feature-cross">
+                                    <span class="cross-badge">✗</span>
+                                    <span class="feature-text">Ui templates</span>
+                                </div>
+                            </td>
+                        </tr>
+                        
+                        <tr>
+                            <td>Stack</td>
+                            <td>
+                                <div class="feature-check">
+                                    <span class="check-badge">✓</span>
+                                    <span class="feature-text">End-to-end product Platform</span>
+                                </div>
+                            </td>
+                            <td>
+                                <div class="feature-cross">
+                                    <span class="cross-badge">✗</span>
+                                    <span class="feature-text">Frontend-first builder</span>
+                                </div>
+                            </td>
+                        </tr>
+                        
+                        <tr>
+                            <td>Data hosting</td>
+                            <td>
+                                <div class="feature-check">
+                                    <span class="check-badge">✓</span>
+                                    <span class="feature-text">LocaL sovereign infrastructure</span>
+                                </div>
+                            </td>
+                            <td>
+                                <div class="feature-cross">
+                                    <span class="cross-badge">✗</span>
+                                    <span class="feature-text">Centralized cloud</span>
+                                </div>
+                            </td>
+                        </tr>
+                        
+                        <tr>
+                            <td>Ai model</td>
+                            <td>
+                                <div class="feature-check">
+                                    <span class="check-badge">✓</span>
+                                    <span class="feature-text">Proprietary regional modela</span>
+                                </div>
+                            </td>
+                            <td>
+                                <div class="feature-cross">
+                                    <span class="cross-badge">✗</span>
+                                    <span class="feature-text">API-based LLM</span>
+                                </div>
+                            </td>
+                        </tr>
+                        
+                        <tr>
+                            <td>Compliance</td>
+                            <td>
+                                <div class="feature-check">
+                                    <span class="check-badge">✓</span>
+                                    <span class="feature-text">Native datd residency</span>
+                                </div>
+                            </td>
+                            <td>
+                                <div class="feature-cross">
+                                    <span class="cross-badge">✗</span>
+                                    <span class="feature-text">Depends on providers</span>
+                                </div>
+                            </td>
+                        </tr>
+                        
+                        <tr>
+                            <td>TooL dependency</td>
+                            <td>
+                                <div class="feature-check">
+                                    <span class="check-badge">✓</span>
+                                    <span class="feature-text">None</span>
+                                </div>
+                            </td>
+                            <td>
+                                <div class="feature-cross">
+                                    <span class="cross-badge">✗</span>
+                                    <span class="feature-text">Stripe,n8n,Notion.....</span>
+                                </div>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- Waitlist Intro Section -->
+    <section class="waitlist-intro-section">
+        <div class="waitlist-intro-container">
+            <h2 class="waitlist-main-title">Join the Waitlist</h2>
+            <p class="waitlist-subtitle">Pockit Launches on ApriL 15,2026.<br>Get early access,prioity onboarding and founder updates.</p>
+        </div>
+    </section>
+
+    <!-- Signup Section -->
+    <section class="signup-section">
+        <div class="signup-container">
+            <div class="form-group">
+                <label for="email">Work email </label>
+                <div class="input-with-icon">
+                    <i class="fas fa-envelope"></i>
+                    <input type="email" id="email" placeholder="Enter your email address">
+                </div>
+            </div>
+            
+            <div class="form-group">
+                <label for="username">FuLL name  <span class="optional">(optional)</span>                 </label>
+                <div class="input-with-icon">
+                    <i class="fas fa-user"></i>
+                    <input type="text" id="username" placeholder="John Doe">
+                </div>
+            </div>
+            
+            <div class="form-group">
+                <label for="company">
+                    Company
+                    <span class="optional">(optional)</span>
+                </label>
+                <div class="input-with-icon">
+                    <i class="fas fa-building"></i>
+                    <input type="text" id="company" placeholder="Your company name">
+                </div>
+            </div>
+            
+            <div class="question-group">
+                <h3>What are you building?</h3>
+                <div class="options-container" id="buildingOptions">
+                    <div class="option">B2B SaaS</div>
+                    <div class="option">Website/Landing Page</div>
+                    <div class="option">E-commerce</div>
+                    <div class="option">Consumer App</div>
+                    <div class="option">Marketplace</div>
+                    <div class="option">internal tool</div>
+                    <div class="option">Other</div>
+                </div>
+            </div>
+            
+            <div class="question-group">
+                <h3>Data Residency Preference</h3>
+                <div class="options-container" id="dataOptions">
+                    <div class="option">France</div>
+                    <div class="option">Dubai(UAE)</div>
+                    <div class="option">Other /TELL US</div>
+                </div>
+            </div>
+            
+            <div class="text-question">
+                <h3>
+                     Anything we should know?
+                    <span class="hint-text">(optional)</span>
+                </h3>
+                <textarea placeholder="Tell us about your project..."></textarea>
+            </div>
+            
+            <button class="submit-btn">join the waitlist
+                <span class="arrow">→</span>
+            </button>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer-container">
+        <div class="footer-program-header">
+            <div class="footer-logo-container">
+                <img src="images/logo-transparent.png" alt="POKIT Logo" style="width: 100%; height: 100%; object-fit: contain;">
+            </div>
+            <h2 class="footer-program-name">pokit.ai</h2>
+        </div>
+        
+        <p class="footer-light-gray-text">
+            Le copilote IA qui transforme les idées en produits
+        </p>
+        
+        <div class="footer-keywords-container">
+            <span class="footer-keyword">Development</span>
+            <span class="footer-keyword">Design</span>
+            <span class="footer-keyword">Backend</span>
+            <span class="footer-keyword">Infrastructure</span>
+            <span class="footer-keyword">Deployment</span>
+        </div>
+        
+        <div class="footer-copyright">
+            Pockit.Ai © 2024
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
